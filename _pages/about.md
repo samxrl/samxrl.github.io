@@ -30,6 +30,29 @@ My research interests include SE4AI, trustworthy AI, and LLM safety. If you are 
 
 # 📝 Publications 
 
+<div class="paper-box">
+  <div class="paper-box-image">
+    <div>
+      <div class="badgeImg">NeurIPS 2026 (CCF-A)</div>
+      <a href="{{ '/images/JEDI.png' | relative_url }}">
+        <img src="{{ '/images/JEDI.png' | relative_url }}" alt="JEDI extracts detection and intervention vectors offline and uses them to steer streaming responses." width="100%" style="padding-top: 1.8em;">
+      </a>
+    </div>
+  </div>
+  <div class="paper-box-text" markdown="1">
+
+[JEDI: Real-Time Jailbreak Defense for LLMs via In-Generation Detection and Intervention](https://neurips.cc/virtual/2026/loc/sydney/poster/148992)
+
+**Ruilin Xie**, Bixin Li, Yongqiang Tian, Xinyu Chen, Lulu Wang
+
+- JEDI monitors an LLM’s hidden states token by token. When it detects a sustained shift toward complying with a harmful request, it steers the response toward refusal.
+- Across six LLMs and eleven jailbreak methods, JEDI achieved a mean defense success rate of 95.7% and added 3 ms to the average time to first token.
+
+📃[**Paper**]({{ '/files/JEDI.pdf' | relative_url }}) &nbsp; 🖥️[**Code**](https://github.com/samxrl/JEDI)
+
+  </div>
+</div>
+
 <div class='paper-box'><div class='paper-box-image'><div><div class="badgeImg">TOSEM (CCF-A)</div><img src='../images/IATT.png' alt="sym" width="100%"></div></div>
 <div class='paper-box-text' markdown="1">
 
