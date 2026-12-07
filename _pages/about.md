@@ -16,7 +16,7 @@ My research interests include SE4AI, trustworthy AI, and LLM safety. If you are 
 
 
 # 🔥 News
-- *2026.12*: &nbsp;🎉🎉 Our paper *GradShield* was accepted for publication.
+- *2026.12*: &nbsp;🎉🎉 Our paper *GradShield* was accepted for publication in *IEEE Transactions on Dependable and Secure Computing* (TDSC).
 - *2026.12*: &nbsp;🎉 I was invited to serve as a reviewer for ICML 2027.
 - *2026.11*: &nbsp;🎉🎉 Our paper *DiffHallu* was accepted for publication in the *Journal of Software* (JOS, 软件学报).
 - *2026.09*: &nbsp;🎉🎉 One paper is accepted by NeurIPS 2026.
@@ -26,9 +26,28 @@ My research interests include SE4AI, trustworthy AI, and LLM safety. If you are 
 
 # 📝 Publications 
 
-- <span class="badge">Accepted</span> &nbsp; **GradShield: Defending Large Language Models against Jailbreak Attacks via Tendency-Sensitive Token Attribution**
+<div class="paper-box">
+  <div class="paper-box-image">
+    <div>
+      <div class="badgeImg">TDSC（CCF-A）</div>
+      <a href="{{ '/images/GradShield.png' | relative_url }}">
+        <img src="{{ '/images/GradShield.png' | relative_url }}" alt="GradShield uses early decoding to score input tokens and guide perturbations before selecting a response." width="100%" style="padding-top: 1.8em;">
+      </a>
+    </div>
+  </div>
+  <div class="paper-box-text" markdown="1">
 
-    **Ruilin Xie**, Bixin Li, Xiaoning Du, Xiang Chen, Zhanqi Cui, Lulu Wang, Li Liao, Ying Zhou
+**GradShield: Defending Large Language Models against Jailbreak Attacks via Tendency-Sensitive Token Attribution** *(Accepted)*
+
+**Ruilin Xie**, Bixin Li, Xiaoning Du, Xiang Chen, Zhanqi Cui, Lulu Wang, Li Liao, Ying Zhou
+
+- GradShield identifies the input tokens that most influence a model’s early response, then selectively perturbs their embeddings to defend against jailbreaks without additional training.
+- Across seven LLMs, it achieved a 64.1% average defense success rate on single-turn jailbreaks and 52.7% at the conversation level on a multi-turn jailbreak benchmark.
+
+🖥️[**Code**](https://github.com/samxrl/GradShield)
+
+  </div>
+</div>
 
 <div class="paper-box">
   <div class="paper-box-image">
