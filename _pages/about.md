@@ -42,7 +42,7 @@ My research interests include SE4AI, trustworthy AI, and LLM safety. If you are 
 **Ruilin Xie**, Bixin Li, Xiaoning Du, Xiang Chen, Zhanqi Cui, Lulu Wang, Li Liao, Ying Zhou
 
 - GradShield identifies the input tokens that most influence a model’s early response, then selectively perturbs their embeddings to defend against jailbreaks without additional training.
-- Across seven LLMs, it achieved a 64.1% average defense success rate on single-turn jailbreaks and 52.7% at the conversation level on a multi-turn jailbreak benchmark.
+- Experiments cover single-turn and multi-turn jailbreaks across seven LLMs, with additional evaluation of response quality and refusals on benign prompts.
 
 🖥️[**Code**](https://github.com/samxrl/GradShield)
 
