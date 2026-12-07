@@ -16,6 +16,7 @@ My research interests include SE4AI, trustworthy AI, and LLM safety. If you are 
 
 
 # 🔥 News
+- *2026.12*: &nbsp;🎉🎉 Our paper *GradShield* was accepted for publication.
 - *2026.12*: &nbsp;🎉 I was invited to serve as a reviewer for ICML 2027.
 - *2026.11*: &nbsp;🎉🎉 Our paper *DiffHallu* was accepted for publication in the *Journal of Software* (JOS, 软件学报).
 - *2026.09*: &nbsp;🎉🎉 One paper is accepted by NeurIPS 2026.
@@ -24,6 +25,10 @@ My research interests include SE4AI, trustworthy AI, and LLM safety. If you are 
 
 
 # 📝 Publications 
+
+- <span class="badge">Accepted</span> &nbsp; **GradShield: Defending Large Language Models against Jailbreak Attacks via Tendency-Sensitive Token Attribution**
+
+    **Ruilin Xie**, Bixin Li, Xiaoning Du, Xiang Chen, Zhanqi Cui, Lulu Wang, Li Liao, Ying Zhou
 
 <div class="paper-box">
   <div class="paper-box-image">
