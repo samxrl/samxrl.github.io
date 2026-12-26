@@ -16,7 +16,7 @@ My research interests include SE4AI, trustworthy AI, and LLM safety. If you are 
 
 
 # 🔥 News
-- *2026.12*: &nbsp;🎉🎉 Our paper [*GradShield*](https://doi.org/10.1109/TDSC.2026.3764515) was published online in *IEEE Transactions on Dependable and Secure Computing* (TDSC).
+- *2026.12*: &nbsp;🎉🎉 Our paper *GradShield* was accepted for publication in *IEEE Transactions on Dependable and Secure Computing* (TDSC).
 - *2026.12*: &nbsp;🎉 I was invited to serve as a reviewer for ICML 2027.
 - *2026.11*: &nbsp;🎉🎉 Our paper *DiffHallu* was accepted for publication in the *Journal of Software* (JOS, 软件学报).
 - *2026.09*: &nbsp;🎉🎉 One paper is accepted by NeurIPS 2026.
