@@ -16,7 +16,7 @@ My research interests include SE4AI, trustworthy AI, and LLM safety. If you are 
 
 
 # 🔥 News
-- *2026.12*: &nbsp;🎉🎉 Our paper *GradShield* was accepted for publication in *IEEE Transactions on Dependable and Secure Computing* (TDSC).
+- *2026.12*: &nbsp;🎉🎉 Our paper [*GradShield*](https://doi.org/10.1109/TDSC.2026.3764515) was published online in *IEEE Transactions on Dependable and Secure Computing* (TDSC).
 - *2026.12*: &nbsp;🎉 I was invited to serve as a reviewer for ICML 2027.
 - *2026.11*: &nbsp;🎉🎉 Our paper *DiffHallu* was accepted for publication in the *Journal of Software* (JOS, 软件学报).
 - *2026.09*: &nbsp;🎉🎉 One paper is accepted by NeurIPS 2026.
@@ -37,14 +37,14 @@ My research interests include SE4AI, trustworthy AI, and LLM safety. If you are 
   </div>
   <div class="paper-box-text" markdown="1">
 
-**GradShield: Defending Large Language Models against Jailbreak Attacks via Tendency-Sensitive Token Attribution** *(Accepted)*
+[GradShield: Defending Large Language Models Against Jailbreak Attacks Via Tendency-Sensitive Token Attribution](https://doi.org/10.1109/TDSC.2026.3764515)
 
 **Ruilin Xie**, Bixin Li, Xiaoning Du, Xiang Chen, Zhanqi Cui, Lulu Wang, Li Liao, Ying Zhou
 
 - GradShield identifies the input tokens that most influence a model’s early response, then selectively perturbs their embeddings to defend against jailbreaks without additional training.
 - Experiments cover single-turn and multi-turn jailbreaks across seven LLMs, with additional evaluation of response quality and refusals on benign prompts.
 
-🖥️[**Code**](https://github.com/samxrl/GradShield)
+📃[**Paper**](https://ieeexplore.ieee.org/document/11856825/) &nbsp; 🖥️[**Code**](https://github.com/samxrl/GradShield)
 
   </div>
 </div>
